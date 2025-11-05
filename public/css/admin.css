@@ -1,0 +1,126 @@
+/**
+ * Admin styles for Login Activity Tracker.
+ *
+ * @package Login_Activity_Tracker
+ * @subpackage Public
+ * @since 1.0.0
+ */
+
+/* Ensure table is visible - critical for rendering */
+.wp-list-table {
+	display: table !important;
+	width: 100% !important;
+	border-collapse: collapse !important;
+	visibility: visible !important;
+	opacity: 1 !important;
+}
+
+.wp-list-table thead,
+.wp-list-table tbody,
+.wp-list-table tfoot {
+	display: table-row-group !important;
+	visibility: visible !important;
+}
+
+.wp-list-table tr {
+	display: table-row !important;
+	visibility: visible !important;
+}
+
+.wp-list-table th,
+.wp-list-table td {
+	display: table-cell !important;
+	padding: 8px 10px;
+	border: 1px solid #c3c4c7;
+	visibility: visible !important;
+}
+
+.wp-list-table thead th {
+	background: #f6f7f7;
+	font-weight: 600;
+}
+
+.wp-list-table tbody tr:hover {
+	background: #f6f7f7;
+}
+
+/* Ensure table wrapper is visible */
+#lat-login-activity-form {
+	visibility: visible !important;
+}
+
+#lat-login-activity-form table {
+	display: table !important;
+	width: 100% !important;
+}
+
+/* Event type badges */
+.lat-event-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+.lat-event-login_success {
+	background-color: #00a32a;
+	color: #fff;
+}
+
+.lat-event-login_failed {
+	background-color: #d63638;
+	color: #fff;
+}
+
+.lat-event-logout {
+	background-color: #2271b1;
+	color: #fff;
+}
+
+/* New device/IP indicators */
+.lat-new-indicator {
+	color: #d63638;
+	font-size: 11px;
+	font-weight: 600;
+}
+
+/* Admin page styling */
+.lat-login-activity-form .tablenav {
+	margin-top: 10px;
+}
+
+.lat-login-activity-form .tablenav.top {
+	margin-bottom: 10px;
+}
+
+/* Filter controls */
+.alignleft.actions {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.alignleft.actions select,
+.alignleft.actions input[type="date"] {
+	margin-right: 10px;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 782px) {
+	.alignleft.actions {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.alignleft.actions select,
+	.alignleft.actions input[type="date"] {
+		width: 100%;
+		margin-right: 0;
+		margin-bottom: 5px;
+	}
+}
+
